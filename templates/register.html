@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - CyberSafe</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>CyberSafe</h1>
+        <h2>Create Account</h2>
+
+        <form action="/register" method="POST">
+            <input type="text" name="username" placeholder="Enter Username" required>
+
+            <input type="email" name="email" placeholder="Enter Email" required>
+
+            <input type="password" name="password" placeholder="Create Password" required>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p>Already have an account?
+            <a href="/login">Login Here</a>
+        </p>
+    </div>
+</body>
+</html>
