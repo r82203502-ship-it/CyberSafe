@@ -2,10 +2,8 @@ from flask import Flask, render_template, request, redirect, url_for, session, f
 import sqlite3
 import os
 from werkzeug.security import generate_password_hash, check_password_hash
-
+app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY", "temporary-local-key")
-
-
 def get_db():
     conn = sqlite3.connect("cybersafe.db")
     conn.row_factory = sqlite3.Row
